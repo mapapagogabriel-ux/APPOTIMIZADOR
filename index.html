@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NinjaClean - Portal Oficial</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <img src="logo.png" alt="NinjaClean">
+      <span>NINJACLEAN</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#" class="nav-item active" data-target="app-view">App NinjaClean</a></li>
+      <li><a href="#" class="nav-item" data-target="iso-view">ISOs do Windows</a></li>
+    </ul>
+    <div class="nav-btn">
+      <a href="#" class="btn btn-outline"><i class="fa-solid fa-user-shield"></i> Painel</a>
+    </div>
+  </nav>
+
+  <!-- Main Content Wrapper -->
+  <main class="content-wrapper">
+    
+    <!-- SECTION: APP NINJACLEAN -->
+    <section id="app-view" class="view-section active">
+      <div class="hero-container">
+        <div class="hero-text">
+          <div class="badge">Versão 1.0.0 Oficial Lançada</div>
+          <h1 class="glitch-text" data-text="Otimização Furtiva e Letal.">Otimização Furtiva e Letal.</h1>
+          <p>O NinjaClean desativa telemetria, bloqueia serviços inúteis e injeta prioridade máxima de CPU nos seus jogos. Transforme seu PC de escritório em uma máquina de FPS puro.</p>
+          
+          <div class="hero-actions">
+            <a href="../app/dist/NinjaClean Setup 1.0.0.exe" class="btn btn-primary" download>
+              <i class="fa-solid fa-download"></i> Baixar NinjaClean
+            </a>
+            <a href="#features" class="btn btn-secondary">Ver Recursos</a>
+          </div>
+          
+          <div class="stats-row">
+            <div class="stat-item">
+              <i class="fa-solid fa-check-circle" style="color: var(--green);"></i> 100% Seguro
+            </div>
+            <div class="stat-item">
+              <i class="fa-solid fa-bolt" style="color: var(--cyan);"></i> +FPS em Jogos
+            </div>
+            <div class="stat-item">
+              <i class="fa-solid fa-shield-halved" style="color: var(--purple);"></i> Sem Bloatware
+            </div>
+          </div>
+        </div>
+        
+        <div class="hero-image">
+          <!-- Mockup or abstract shape representing the app -->
+          <div class="app-mockup glass-panel">
+            <div class="mockup-header">
+              <div class="dots"><span></span><span></span><span></span></div>
+              <div class="mockup-title">NinjaClean Pro</div>
+            </div>
+            <div class="mockup-body">
+              <i class="fa-solid fa-user-ninja mockup-icon"></i>
+              <div class="mockup-lines">
+                <div class="line w-80"></div>
+                <div class="line w-60"></div>
+                <div class="line w-90"></div>
+                <div class="line w-40"></div>
+              </div>
+              <div class="mockup-btn theme-green">OTIMIZAR AGORA</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: ISO WINDOWS (EM DEV) -->
+    <section id="iso-view" class="view-section dev-mode">
+      <div class="dev-container glass-panel">
+        <div class="dev-icon">
+          <i class="fa-brands fa-windows" style="color: var(--cyan);"></i>
+          <i class="fa-solid fa-screwdriver-wrench overlay-icon"></i>
+        </div>
+        <h2 class="glitch-text" data-text="ISOs Customizadas">ISOs Customizadas</h2>
+        <h3 class="dev-badge">EM DESENVOLVIMENTO</h3>
+        <p>Estamos forjando Sistemas Operacionais (Windows 10 e 11) limpos, focados em performance extrema, sem Xbox App, sem Edge, sem Telemetria. Apenas você e seus jogos.</p>
+        
+        <div class="progress-container">
+          <div class="progress-bar">
+            <div class="progress-fill"></div>
+          </div>
+          <span class="progress-text">Construindo ISOs... 35%</span>
+        </div>
+        
+        <p class="notify-text">Fique ligado! Avisaremos quando o download estiver disponível.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 NinjaClean. Otimização sem compromisso.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
